@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/news-image-20261126/Zoldix/news-image-20261126/reward.svg)](https://make.fun/bounty/news-image-20261126?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261126)
 
 A single-image newspaper front page summing up **Thursday 26 November 2026**
-(UTC) in 30 stories across 7 regions. Entry for the make.fun competition
+(UTC) in 33 stories across 8 regions. Entry for the make.fun competition
 `news-image-20261126`.
 
 ## The image
@@ -29,8 +29,8 @@ static news cutoff of **26 Nov 2026 · 23:59 UTC**.
   Bangkok refinery blast · Storm cuts power to 900,000 · Germany foils
   synagogue plot · Korea lifts rate to 3.25% · Milan rally to win 4-2 ·
   N. Korea halts missile flow
-- **15 briefs** (16–30) across Latin America, Oceania, Asia, Europe,
-  the Middle East and North America, plus a UTC timeline, a pin map of the
+- **18 briefs** (16–33) across Latin America, Oceania, Asia, Europe,
+  the Middle East, North America, Africa and space, plus a UTC timeline, a pin map of the
   15 illustrated stories, and a DATE CHECK bar excluding nine 25 November
   stories that are not 26 November news.
 
